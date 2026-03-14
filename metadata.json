@@ -1,0 +1,8 @@
+{
+  "name": "VidyaMitra: The Intelligent Career Agent",
+  "description": "An AI-driven career development platform for resume analysis, skill gap detection, personalized learning plans, mock interviews, and job recommendations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
